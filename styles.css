@@ -1,0 +1,51 @@
+/* styles.css - custom styles */
+:root {
+  --brand-blue: #003366;
+  --brand-orange: #E8751A;
+  --dark-blue: #0B3B66;
+}
+
+body { font-family: 'Inter', sans-serif; }
+
+/* Dropdown hover for larger screens */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* Dropdown menu base */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: white;
+  z-index: 50;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.12);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* Announcement ticker animation */
+.announcement-ticker {
+  display: inline-block;
+  animation: ticker-scroll 30s linear infinite;
+}
+
+@keyframes ticker-scroll {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Carousel default state */
+.carousel-item { opacity: 0; pointer-events: none; }
+.carousel-item.active { opacity: 1; pointer-events: auto; }
+
+/* Modal show */
+#enquiry-modal.show { display: flex; }
+.modal-content { max-height: 85vh; overflow: auto; }
+
+/* Small improvements */
+.carousel-dot { transition: opacity .2s, transform .2s; }
+.carousel-dot.active { transform: scale(1.25); opacity: 1; }
+
+@media (max-width: 767px) {
+  .dropdown:hover .dropdown-menu { display: none; } /* prevent hover menu on mobile */
+}

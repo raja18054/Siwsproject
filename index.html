@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SIWS College of Arts, Science & Commerce</title>
+
+  <!-- Tailwind CDN (for quick hosting). For production, build Tailwind locally. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Local stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Header -->
+  <header class="bg-white shadow-md sticky top-0 z-40">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center py-2 border-b">
+        <div class="flex items-center space-x-4">
+          <img src="https://placehold.co/80x80/003366/FFFFFF?text=SIWS" alt="SIWS College Logo" class="h-16 w-16 md:h-20 md:w-20">
+          <div>
+            <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-blue-900">S.I.W.S. College</h1>
+            <p class="text-sm md:text-base text-gray-600">N. R. Swamy College of Commerce &amp; Smt. Thirumalai College of Science</p>
+          </div>
+        </div>
+
+        <div class="hidden md:flex items-center space-x-4">
+          <a href="#" class="text-sm text-gray-700 hover:text-blue-800">Careers</a>
+          <a href="#" class="text-sm text-gray-700 hover:text-blue-800">Alumni</a>
+          <button id="enquire-now-button" class="text-sm bg-orange-500 text-white px-4 py-2 rounded-md hover:bg-orange-600">Enquire Now</button>
+        </div>
+      </div>
+
+      <!-- Main Navigation -->
+      <nav class="flex justify-between items-center py-2">
+        <div class="hidden md:flex space-x-6">
+          <a href="#" class="text-gray-700 hover:text-blue-800 font-medium">Home</a>
+
+          <div class="relative dropdown">
+            <button class="text-gray-700 hover:text-blue-800 font-medium">About Us <i class="fas fa-chevron-down text-xs ml-1"></i></button>
+            <div class="dropdown-menu w-48 mt-2 rounded-md shadow-lg">
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our History</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Vision &amp; Mission</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Principal's Desk</a>
+            </div>
+          </div>
+
+          <div class="relative dropdown">
+            <button class="text-gray-700 hover:text-blue-800 font-medium">Academics <i class="fas fa-chevron-down text-xs ml-1"></i></button>
+            <div class="dropdown-menu w-48 mt-2 rounded-md shadow-lg">
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Departments</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Syllabus</a>
+            </div>
+          </div>
+
+          <div class="relative dropdown">
+            <button class="text-gray-700 hover:text-blue-800 font-medium">Admissions <i class="fas fa-chevron-down text-xs ml-1"></i></button>
+            <div class="dropdown-menu w-48 mt-2 rounded-md shadow-lg">
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Admission Process</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Fee Structure</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Online Application</a>
+            </div>
+          </div>
+
+          <a href="#" class="text-gray-700 hover:text-blue-800 font-medium">Contact Us</a>
+        </div>
+
+        <button id="mobile-menu-button" class="md:hidden p-2" aria-label="Open mobile menu">
+          <i class="fas fa-bars text-2xl"></i>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100">Home</a>
+      <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100">About Us</a>
+      <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100">Academics</a>
+      <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100">Admissions</a>
+      <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100">Contact Us</a>
+      <div class="px-4 py-3 border-t">
+        <button id="mobile-enquire" class="w-full text-left bg-orange-500 text-white px-4 py-2 rounded-md">Enquire Now</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative h-64 md:h-[calc(100vh-150px)] w-full overflow-hidden">
+      <div id="carousel-container" class="relative h-full">
+        <div class="carousel-item absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0">
+          <img src="https://placehold.co/1600x700/003366/FFFFFF?text=Welcome+to+SIWS+College" class="w-full h-full object-cover" alt="Campus Image 1">
+          <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center p-4">
+            <h2 class="text-white text-2xl sm:text-4xl lg:text-5xl font-bold text-center">Empowering Minds, Shaping Futures</h2>
+          </div>
+        </div>
+
+        <div class="carousel-item absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0">
+          <img src="https://placehold.co/1600x700/E8751A/FFFFFF?text=State-of-the-Art+Facilities" class="w-full h-full object-cover" alt="Campus Image 2">
+          <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center p-4">
+            <h2 class="text-white text-2xl sm:text-4xl lg:text-5xl font-bold text-center">Excellence in Education Since 1936</h2>
+          </div>
+        </div>
+
+        <div class="carousel-item absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0">
+          <img src="https://placehold.co/1600x700/4F6F52/FFFFFF?text=Vibrant+Student+Life" class="w-full h-full object-cover" alt="Campus Image 3">
+          <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center p-4">
+            <h2 class="text-white text-2xl sm:text-4xl lg:text-5xl font-bold text-center">Join a Community of Learners</h2>
+          </div>
+        </div>
+
+        <!-- Carousel controls (optional) -->
+        <div id="carousel-controls" class="absolute bottom-6 left-1/2 transform -translate-x-1/2 flex gap-2 z-20">
+          <button class="carousel-dot w-3 h-3 rounded-full bg-white/60" aria-label="Slide 1"></button>
+          <button class="carousel-dot w-3 h-3 rounded-full bg-white/30" aria-label="Slide 2"></button>
+          <button class="carousel-dot w-3 h-3 rounded-full bg-white/30" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Announcements Ticker -->
+    <div class="bg-blue-900 text-white py-2 overflow-hidden">
+      <div class="container mx-auto px-4 flex items-center">
+        <span class="font-bold text-lg mr-4 flex-shrink-0">Announcements:</span>
+        <div class="w-full overflow-hidden">
+          <p class="announcement-ticker whitespace-nowrap">
+            <span class="mx-8">FYJC 2024-25 admissions are now open.</span>
+            <span class="mx-8">TYBSc IT Semester VI results declared.</span>
+            <span class="mx-8">Annual Day celebrations on 15th September 2025.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="py-12 md:py-16 bg-white">
+      <div class="container mx-auto px-4 grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">Welcome to SIWS College</h2>
+          <p class="text-gray-600 mb-4">
+            Established in 1936, the South Indian Welfare Society's College of Arts, Science, and Commerce is a premier educational institution in Mumbai. We are committed to providing holistic education that fosters intellectual growth, character development, and social responsibility.
+          </p>
+          <p class="text-gray-600 mb-6">
+            Our institution is accredited by NAAC with an 'A' grade and is known for its academic excellence, experienced faculty, and vibrant campus life. We offer a wide range of undergraduate and postgraduate programs.
+          </p>
+          <a href="#" class="bg-orange-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-orange-600 transition">Read More</a>
+        </div>
+        <div>
+          <img src="https://placehold.co/600x400/CCCCCC/FFFFFF?text=College+Building" alt="College Building" class="rounded-lg shadow-xl w-full">
+        </div>
+      </div>
+    </section>
+
+    <!-- Principal's Message -->
+    <section class="py-12 md:py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-900 mb-8">From the Principal's Desk</h2>
+        <div class="bg-white p-8 rounded-lg shadow-lg max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-6 md:gap-8">
+          <img src="https://placehold.co/200x200/003366/FFFFFF?text=Principal" alt="Principal" class="w-40 h-40 rounded-full object-cover border-4 border-orange-500 flex-shrink-0">
+          <div>
+            <p class="text-gray-600 italic mb-4">"Education is the most powerful weapon which you can use to change the world. At SIWS, we strive to equip our students with the knowledge and skills to become leaders and innovators of tomorrow."</p>
+            <h4 class="font-bold text-blue-900">Dr. Jane Doe</h4>
+            <p class="text-gray-500">Principal, SIWS College</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-12 md:py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-900 mb-8">Glimpses of Our Campus</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="overflow-hidden rounded-lg shadow-lg group">
+            <img src="https://placehold.co/400x300/F28585/FFFFFF?text=Event+1" alt="Gallery Image 1" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+          </div>
+          <div class="overflow-hidden rounded-lg shadow-lg group">
+            <img src="https://placehold.co/400x300/7469B6/FFFFFF?text=Sports+Day" alt="Gallery Image 2" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+          </div>
+          <div class="overflow-hidden rounded-lg shadow-lg group">
+            <img src="https://placehold.co/400x300/40A578/FFFFFF?text=Lab+Session" alt="Gallery Image 3" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+          </div>
+          <div class="overflow-hidden rounded-lg shadow-lg group">
+            <img src="https://placehold.co/400x300/FFC374/FFFFFF?text=Graduation" alt="Gallery Image 4" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white">
+    <div class="container mx-auto px-4 py-12 md:py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div>
+        <h3 class="text-xl font-bold mb-4">SIWS College</h3>
+        <p class="text-gray-300">Plot No. 337, Sewri-Wadala Estate, Major R. Parameshwaran Marg, Wadala, Mumbai - 400 031, India.</p>
+        <div class="mt-4 flex space-x-4">
+          <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-facebook-f text-xl"></i></a>
+          <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-twitter text-xl"></i></a>
+          <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-instagram text-xl"></i></a>
+          <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-linkedin-in text-xl"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="text-gray-300 hover:text-white">Home</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white">About Us</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white">Admissions</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold mb-4">Academics</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="text-gray-300 hover:text-white">Arts</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white">Science</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white">Commerce</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white">IT &amp; CS</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+        <ul class="space-y-2 text-gray-300">
+          <li><i class="fas fa-phone-alt mr-2"></i> +91 22 2401 1989</li>
+          <li><i class="fas fa-envelope mr-2"></i> info@siwscollege.edu.in</li>
+          <li><i class="fas fa-map-marker-alt mr-2"></i> Wadala, Mumbai</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-blue-950 text-center py-4">
+      <p class="text-gray-400">&copy; 2025 SIWS College. All Rights Reserved. Designed by You.</p>
+    </div>
+  </footer>
+
+  <!-- Enquiry Modal -->
+  <div id="enquiry-modal" class="fixed inset-0 bg-black bg-opacity-60 z-50 hidden items-center justify-center p-4">
+    <div class="modal-content bg-white rounded-lg shadow-xl p-6 md:p-8 max-w-3xl w-full relative transform transition-transform duration-300 scale-95">
+      <button id="close-modal-button" class="absolute top-4 right-4 text-gray-500 hover:text-gray-800" aria-label="Close modal">
+        <i class="fas fa-times text-2xl"></i>
+      </button>
+      <h2 class="text-2xl md:text-3xl font-bold text-blue-900 mb-6 text-center">Courses Offered</h2>
+      <div class="space-y-6 max-h-[70vh] overflow-y-auto pr-4">
+        <!-- Course Items -->
+        <div class="p-4 border rounded-lg hover:shadow-md transition">
+          <h3 class="font-bold text-xl text-orange-600">Bachelor of Commerce (B.Com)</h3>
+          <p class="text-gray-600 mt-2">A comprehensive three-year undergraduate program focusing on commerce, accounting, finance, and economics. Ideal for students aspiring to careers in business and finance.</p>
+        </div>
+
+        <div class="p-4 border rounded-lg hover:shadow-md transition">
+          <h3 class="font-bold text-xl text-orange-600">Bachelor of Science in Information Technology (B.Sc. IT)</h3>
+          <p class="text-gray-600 mt-2">This degree program covers all aspects of information technology, including software development, database management, networking, and cybersecurity. Prepares students for the dynamic IT industry.</p>
+        </div>
+
+        <div class="p-4 border rounded-lg hover:shadow-md transition">
+          <h3 class="font-bold text-xl text-orange-600">Bachelor of Arts (B.A.)</h3>
+          <p class="text-gray-600 mt-2">A versatile degree with specializations in subjects like History, Economics, and English Literature. It enhances critical thinking and communication skills, opening doors to various professions.</p>
+        </div>
+
+        <div class="p-4 border rounded-lg hover:shadow-md transition">
+          <h3 class="font-bold text-xl text-orange-600">Bachelor of Management Studies (B.M.S.)</h3>
+          <p class="text-gray-600 mt-2">A professional course designed to equip students with managerial skills and business acumen. The curriculum includes marketing, finance, human resources, and operations management.</p>
+        </div>
+
+        <div class="p-4 border rounded-lg hover:shadow-md transition">
+          <h3 class="font-bold text-xl text-orange-600">Master of Commerce (M.Com)</h3>
+          <p class="text-gray-600 mt-2">A two-year postgraduate program offering advanced studies in Commerce with specializations in Accountancy or Business Management, suitable for those seeking expertise in the field.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Local JS -->
+  <script src="script.js"></script>
+</body>
+</html>
